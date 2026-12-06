@@ -1,0 +1,25 @@
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
