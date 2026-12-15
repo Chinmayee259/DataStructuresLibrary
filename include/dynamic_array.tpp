@@ -111,7 +111,7 @@
 
     // 6. get()
     template <typename T>
-    T DynamicArray<T>::get(int index) const{
+    T& DynamicArray<T>::get(int index){
         if(index < 0 || index >= size){
             throw out_of_range("Invalid array index");
         }
@@ -193,4 +193,11 @@
 
         // Decrese size
         size--;
+    }
+
+
+    // Clear
+    template <typename T>
+    void DynamicArray<T>::clear() {
+        size = 0;
     }

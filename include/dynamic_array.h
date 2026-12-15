@@ -27,7 +27,7 @@ class DynamicArray{
 
         void erase(int index); // Removes the element at the specified index. and subsequent elements shift left. T.C = O(n)
 
-        T get(int index) const; // Returns the element present at a particular index.T - Return type
+        T& get(int index); // Returns the element present at a particular index.T - Return type
         void set(int index, const T& value);  // Update an element at an existing index
 
         int getSize() const; // Returns the number of elements currently stored in the array. Size means the number of elements actually present.
@@ -37,6 +37,8 @@ class DynamicArray{
         bool isEmpty() const;  // Checks whether the array contains any elements. true if size is 0. false if size is greater than 0.
  
         void display() const;   // Displays array elements 
+
+        void clear();
 
 };
 
