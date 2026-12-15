@@ -33,7 +33,7 @@ void Stack<T>::pop(){
 
 template <typename T>
 T& Stack<T>::top(){
-    if(data.isEmpty()){
+    if(isEmpty()){
         throw std::out_of_range("Stack is empty.");
     }
 
